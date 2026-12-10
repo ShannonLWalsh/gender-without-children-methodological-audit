@@ -1,0 +1,7 @@
+code_family,example_diagnoses,interpretation,provenance
+H60-H95,Acquired ear disorders,Not limited to congenital hearing malformations,"Landais 2026 Appendix Table I.1, ICD description"
+I00-I52; I10-I15,Acquired cardiac conditions and hypertension,Broader than congenital cardiac defects,"Landais 2026 Appendix Table I.1, ICD description"
+R00-R01,Heart murmurs and abnormal heart sounds,Symptoms do not prove congenital malformation,"Landais 2026 Appendix Table I.1, ICD description"
+N00-N29 and urinary ICD-9,"Renal disease, stones, urinary infection",Includes acquired renal/urinary conditions,"Landais 2026 Appendix Table I.1, ICD description"
+M40-M54,Dorsopathies and back pain,Includes common acquired disorders,"Landais 2026 Appendix Table I.1, ICD description"
+Congenital Q codes,Structural congenital anomalies,Closely related to clinical Type II definition,"Landais 2026 Appendix Table I.1, ICD description"
