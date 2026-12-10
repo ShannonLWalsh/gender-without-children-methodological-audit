@@ -1,0 +1,3 @@
+event_time,observed_first_birth_ages,Q_observed_weight,renormalized_bias_B_e,unnormalized_rho_sum,note
+-5,25;35,1.00,0.00,0.00,"hypothetical, not observed Sweden data"
+10,25,0.50,0.10,0.05,"hypothetical, not observed Sweden data"

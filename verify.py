@@ -24,4 +24,14 @@ close(a['education_plus_occupation_fraction_percent'],100*(16.9-9.92)/16.9)
 close(a['survey_earnings_effect_as_percent_of_control_mean'],100*source['Survey adjusted earnings coefficient']/source['Survey comparison earnings mean'])
 assert len(list((B/'figures').glob('*.png')))==5
 for f in (B/'figures').glob('*.png'):assert f.read_bytes().startswith(bytes.fromhex('89504e470d0a1a0a'))
-print('PASS: aggregate counts, PPVs, gaps, education shares, survey check, all five regenerated PNGs')
+# Mathematical illustrative scenarios (NOT a regression replication).
+iv=rows('outputs/iv_sensitivity_scalefree.csv')
+assert len(iv)==5
+for r in iv:close(r['iv_ratio_relative_to_zero_direct'], 1-float(r['assumed_direct_fraction_of_reduced_form']), tol=1e-9)
+sup=rows('outputs/event_time_support_toy.csv')
+assert [int(r['event_time']) for r in sup]==[-5,10]
+close(sup[0]['renormalized_bias_B_e'],0.0,tol=1e-9)
+close(sup[1]['renormalized_bias_B_e'],0.10,tol=1e-9)
+close(sup[0]['Q_observed_weight'],1.0,tol=1e-9)
+close(sup[1]['Q_observed_weight'],0.5,tol=1e-9)
+print('PASS: aggregate counts, PPVs, gaps, education shares, survey check, five PNGs, illustrative IV sensitivity and event-support calculations')

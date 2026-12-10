@@ -11,6 +11,7 @@ Requires Python 3.10+ and the libraries listed in `requirements.txt`:
 ```bash
 python -m pip install -r requirements.txt
 python run_analysis.py
+python run_iv_sensitivity.py
 python verify.py
 ```
 
@@ -33,7 +34,9 @@ sha256sum -c SHA256SUMS.txt
 | `data/figure9_approximate.csv` | Explicitly approximate visual readings, not original regression output |
 | `data/table_c3_code_families.csv` | Interpretive description of broad exclusion-code families |
 | `run_analysis.py` | Recalculate PPVs, CIs, diagnostic summaries, selection illustrations, and five plots |
-| `verify.py` | Confirm selected independent numerical identities and generated plot presence |
+| `verify.py` | Confirm selected independent numerical identities, dynamic-IV scenarios, and generated plot presence |
+| `run_iv_sensitivity.py` | Reproduce scale-free direct-path sensitivity and toy changing-support example (stdlib only) |
+| `DYNAMIC_IV_AUDIT.md` | Algebraic assumptions, scenario definitions, warnings and exact source pointers |
 | `outputs/` | Reference outputs from a successful code run |
 | `figures/` | Reproducible *analytical* plots (not the PDF's fixed artwork) |
 | `CLAIM_TO_SOURCE.md` | Crosswalk from the commentary's analytical exhibits and claims to inputs/outputs |
@@ -51,6 +54,7 @@ In particular:
 - Figure 9 bar heights are approximate readings of a published graphic, not tabulated coefficients or SEs.
 - The explained shares of the gender gap are ratios of model-derived point estimates, without derived confidence intervals.
 - Marginal confidence intervals for STEM estimates do not establish a significant difference between specifications.
+- The dynamic-IV group-support example and direct-path sensitivity multipliers are algebraic/hypothetical only. They are neither Swedish parameter estimates nor corrected causal effects.
 
 This package should be cited **separately from the working paper** if the data or code are reused. The paper itself may be hosted on Zenodo, SSRN or elsewhere, and its layout or version may change without affecting these numerical calculations.
 
